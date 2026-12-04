@@ -1,5 +1,5 @@
 ---
-title: Google Geminiにトーク節約などの改善
+title: Google Geminiにトークン節約などの改善
 date: '2026-11-24'
 source_name: Android Central
 source_url: https://www.androidcentral.com/apps-software/ai/google-gemini-ai-gets-a-token-saving-update-that-anyone-can-appreciate-and-better-native-file-support
