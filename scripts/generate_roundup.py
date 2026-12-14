@@ -26,7 +26,7 @@ from news_validation import roundup_source_reason
 from roundup_markdown import content_texts, inline_texts, internal_links, linked_ids, visible_length
 from roundups import ROUNDUPS_DIR, parse_roundup, previous_week, to_markdown, week_range, weekly_title
 
-MODEL = os.environ.get("ROUNDUP_MODEL", "gpt-5.6-luna")
+MODEL = os.environ.get("ROUNDUP_MODEL", "gpt-6.1-terra")
 MIN_CHARS, MAX_CHARS = 3000, 5000
 MAX_ATTEMPTS = 2
 JST = timezone(timedelta(hours=9))

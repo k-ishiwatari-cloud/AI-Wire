@@ -208,7 +208,7 @@ GitHub Actionsワークフローです。
 (今週の要点と、各テーマの見出し・冒頭の段落)が出ます。
 
 - `scripts/generate_roundup.py` が `content/posts/` の記事のタイトルと要約だけを材料に
-  OpenAI API(既定は `gpt-5.6-luna`。環境変数 `ROUNDUP_MODEL` で変更可)で下書きを書かせ、
+  OpenAI API(既定は `gpt-6.1-terra`。環境変数 `ROUNDUP_MODEL` で変更可)で下書きを書かせ、
   `content/roundups/<週ID>.md`(例: `2026-w44.md`)に書き出す。Web 検索は使わない
 - 下書きは機械的に検査する。存在しない記事へのリンク・リンクなし・空の本文は書き直させ(1 回まで)、
   文字数・外部リンク・材料に見当たらない数字などは PR の本文に確認項目として載せる

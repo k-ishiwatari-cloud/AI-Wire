@@ -10,7 +10,7 @@
     period_end: '2026-11-01'
     summary: 一覧と <meta description> に出す要約
     generated_at: '2026-11-01T22:05:00Z'
-    model: gpt-5.6-luna
+    model: gpt-6.1-terra
     ---
     本文(roundup_markdown.py が扱える Markdown)
 """
