@@ -177,7 +177,7 @@ python3 scripts/build_manifest.py
 ## 完全自動投稿(news_bot.yml)
 
 ChatGPTへの手動コピペに代わり、OpenAI Responses API + Web検索
-(`gpt-5-mini`)を使って1時間ごとに自動でニュースを収集・投稿する
+(既定は `gpt-6.1-terra`。環境変数 `NEWS_BOT_MODEL` で変更可)を使って1時間ごとに自動でニュースを収集・投稿する
 GitHub Actionsワークフローです。
 
 - `scripts/generate_news.py` が直近1〜3日のAIニュースを5〜10件

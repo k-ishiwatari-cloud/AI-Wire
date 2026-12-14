@@ -37,7 +37,7 @@ from redirects import REDIRECTS_PATH, redirected_post_ids
 ROOT = Path(__file__).resolve().parent.parent
 POSTS_DIR = ROOT / "content" / "posts"
 
-MODEL = os.environ.get("NEWS_BOT_MODEL", "gpt-5-mini")
+MODEL = os.environ.get("NEWS_BOT_MODEL", "gpt-6.1-terra")
 ARTICLE_COUNT = os.environ.get("NEWS_BOT_COUNT", "5〜10")
 LOOKBACK_DAYS = 14
 
